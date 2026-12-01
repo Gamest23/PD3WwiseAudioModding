@@ -26,7 +26,7 @@ Clone this Repo
 
 ### Run Command Prompt inside root folder, and run the following:
 
-#### Installing
+#### Installing & Re-running locally
 
 `python -m venv .venv` or `python3 -m venv .venv`
 
@@ -43,14 +43,6 @@ Clone this Repo
 `pip show zensical` to show version number
 
 `pip install --upgrade --force-reinstall zensical`
-
-#### Re-run Website locally:
-
-`python -m venv venv` or `python3 -m venv .venv`
-
-`.\venv\Scripts\activate` or `source venv/bin/activate.fish` to activate the virtual environment
-
-`zensical serve` to begin running the website locally (127.0.0.1:8000)
 
 ----
 

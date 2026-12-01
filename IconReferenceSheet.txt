@@ -80,6 +80,17 @@ Winboat:
 
 
 
+Bottles
+
+:Icons-bottles:
+
+
+Bazzite
+
+:Icons-bazzite:
+
+
+
 General Icons, Emojis:
 
 https://zensical.org/docs/authoring/icons-emojis/

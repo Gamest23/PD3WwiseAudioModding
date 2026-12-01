@@ -23,9 +23,10 @@ nav = [
     ]},
     {"Linux" = [
       {"Linux" = "First Time Setup/First Time Setup Linux/Linux.md"},
-      {"VMware Setup" = "First Time Setup/First Time Setup Linux/VMware Setup.md"},
-      {"Windows Setup" = "First Time Setup/First Time Setup Linux/Windows Setup.md"},
-      {"Work Setup" = "First Time Setup/First Time Setup Linux/Work Setup.md"},
+      {"Wine" = "First Time Setup/First Time Setup Linux/Wine.md"},
+      {"Visual Studio" = "First Time Setup/First Time Setup Linux/Visual Studio.md"},
+      {"Wwise" = "First Time Setup/First Time Setup Linux/Wwise.md"},
+      {"Unreal Engine" = "First Time Setup/First Time Setup Linux/Unreal Engine.md"},
     ]}
   ]},
   {"Fmodel" = "Fmodel/Fmodel.md" },
@@ -172,12 +173,14 @@ toggle.icon = "lucide/sun-moon"
 toggle.name = "Switch to light mode"
 
 [[project.theme.palette]]
+accent = "green"
 media = "(prefers-color-scheme: light)"
 scheme = "default"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
+accent = "green"
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
 toggle.icon = "lucide/moon"

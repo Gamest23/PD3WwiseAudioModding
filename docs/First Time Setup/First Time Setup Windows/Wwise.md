@@ -1,9 +1,12 @@
 ---
 icon: simple/wwise
 ---
+
+# :simple-wwise: Wwise
+
 ## Wwise Launcher
 
-Go ahead and install the [AudioKinetic Launcher](https://www.audiokinetic.com/en/download/). Yes, you do have to make an account with them to install and “activate” the launcher. (make sure to remember your login information, since you need it later)
+Go ahead and install the [AudioKinetic Launcher :Icons-audiokinetic:](https://www.audiokinetic.com/en/download/). Yes, you do have to make an account with them to install and “activate” the launcher. (make sure to remember your login information, since you need it later)
 
 Once you can download the .exe file, open it and go through the installer.
 

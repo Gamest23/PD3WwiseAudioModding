@@ -2,20 +2,11 @@
 icon: simple/unrealengine
 ---
 
-# Unreal Project
-
-## :simple-unrealengine: Blank UE Project
+# :simple-unrealengine: Unreal Project
 
 In the Epic Games launcher, open Unreal Engine (aka the Unreal Editor).
 
 First time opening it may take a while.
-
-!!! info
-    If you're using VMware, you may see this:
-
-    ![](img/resolutionerror.png)
-
-    Click yes
 
 You are going to create a new project, name your project `PAYDAY3` and ensure you don't have any starter content.
 
@@ -131,4 +122,4 @@ If you don't see this, go to Window > Wwise Browser
 
 ## Finished
 
-That is all for the setup! You are now free to explore on your left to get general guiding on how to use Wwise.
+That is all for the setup! You are now free to explore from the top tabs to get general guiding on how to use Wwise.
