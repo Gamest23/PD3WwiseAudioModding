@@ -10,26 +10,26 @@ Download the installer [here :material-microsoft-visual-studio:](https://c2rsetu
 
 In a new terminal, set the WinePrefix.
 
-??? "If you don't remember how"
-    ``` { .yaml .copy }
+??? Info "If you don't remember how"
+    ``` { .sh .copy }
     echo $SHELL
     ```
 
     If the output is /bin/fish:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     set -x WINEPREFIX ~/WinePrefixes/PD3Modding
     ```
 
     If the output is /bin/bash:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
 Enter:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 wine <YOUR .exe INSTALLER>
 ```
 

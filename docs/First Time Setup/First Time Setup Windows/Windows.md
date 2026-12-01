@@ -37,6 +37,16 @@ If you wish to just use a blank Unreal Engine Project, then continue.
 
 This process also **requires** admin privilege access on your windows device.
 
+## Tools to install
+
+### Repak
+
+Even though modding no longer uses just .pak files, it's still required to have one .pak file to contain the Wwise media (your audio files) for your events to play. [Repak in File Explorer Menu](https://modworkshop.net/mod/50337) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span> makes it slightly easier to make them.
+
+### File Converter
+
+[File Converter](https://file-converter.io/?from=readme.md) to easily and locally convert media files, instead of relying on online tools.
+
 ----
 
 [:material-microsoft-visual-studio: Installing Visual Studio 2022](../First%20Time%20Setup%20Windows/Visual%20Studio.md)

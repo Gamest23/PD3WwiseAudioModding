@@ -10,7 +10,7 @@ We need a specific version of Unreal Engine. To install Unreal Engine, we need t
 
 While you’re in the Epic Games Launcher, go ahead and claim the free game of the week on the Store tab of the app. You can do this every week, and it is a different game, just a gamer tip.
 
-!!! info
+!!! Tip
     Optionally, if you don't want to use the Epic Games launcher as an actual game library, you can hide the store and library under settings.
     
     ![](img/HideLibrary.png)

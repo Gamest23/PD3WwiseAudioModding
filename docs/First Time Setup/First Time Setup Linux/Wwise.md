@@ -10,7 +10,7 @@ Go ahead and download the [AudioKinetic Launcher :Icons-audiokinetic:](https://w
 
 In a new terminal, enter the following (replacing `<YOUR .exe FILE>` with the downloaded executable):
 
-``` { .yaml .copy }
+``` { .sh .copy }
 7z x <YOUR .exe FILE> -o$HOME/Downloads/TEMP/exe
 ```
 
@@ -18,7 +18,7 @@ You can add the .exe directory by dragging and dropping the file onto the termin
 
 Close/exit that terminal.
 
-??? "If you're curious why we need to extract the installer instead of just running it through Wine"
+??? Question "If you're curious why we need to extract the installer instead of just running it through Wine"
     When attempting to use the installer like standard, it will be convinced the "Audiokinetic Launcher" is still currently running. Despite it not at all.
 
 In your file browser, navigate to "Downloads/TEMP/exe/$PLUGINSDIR"
@@ -27,17 +27,17 @@ Open the directory in the terminal, you can right click on an empty space inside
 
 Then enter:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 7z x app-64.7z -o$HOME/Downloads/TEMP/Audiokinetic
 ```
 
-``` { .yaml .copy }
+``` { .sh .copy }
 cp -a $HOME/Downloads/TEMP/Audiokinetic $HOME/WinePrefixes/PD3Modding/drive_c/Audiokinetic
 ```
 
 And delete that TEMP folder:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 rm -rf $HOME/Downloads/TEMP
 ```
 
@@ -47,26 +47,26 @@ Close/exit that terminal.
 
 In a new terminal, set the WinePrefix.
 
-??? "If you don't remember how"
-    ``` { .yaml .copy }
+??? Info "If you don't remember how"
+    ``` { .sh .copy }
     echo $SHELL
     ```
 
     If the output is /bin/fish:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     set -x WINEPREFIX ~/WinePrefixes/PD3Modding
     ```
 
     If the output is /bin/bash:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
 Launch Wwise Launcher with the following command:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 wine 'C:\Audiokinetic\Wwise Launcher.exe'
 ```
 
@@ -90,26 +90,26 @@ The process may be similar with Chromium based browsers.
 
 In a new terminal, set the WinePrefix.
 
-??? "If you don't remember how"
-    ``` { .yaml .copy }
+??? Info "If you don't remember how"
+    ``` { .sh .copy }
     echo $SHELL
     ```
 
     If the output is /bin/fish:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     set -x WINEPREFIX ~/WinePrefixes/PD3Modding
     ```
 
     If the output is /bin/bash:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
 Then enter (replacing `<YOUR URL>` from the previous steps):
 
-``` { .yaml .copy }
+``` { .sh .copy }
 wine 'C:\Audiokinetic\Wwise Launcher.exe' <YOUR URL>
 ```
 
@@ -155,7 +155,7 @@ Once it installs, close Audiokinetic Launcher and close the terminal.
 
 Download this epic [PD3WwiseProject](https://github.com/Gamest23/PD3WwiseProject/archive/refs/heads/main.zip) [:simple-github:](https://github.com/Gamest23/PD3WwiseProject) that is totally done right now.
 
-``` { .yaml .copy }
+``` { .sh .copy }
 git -C $HOME/WinePrefixes/PD3Modding/drive_c/PD3WwiseProject clone https://github.com/Gamest23/PD3WwiseProject
 ```
 
@@ -163,7 +163,7 @@ git -C $HOME/WinePrefixes/PD3Modding/drive_c/PD3WwiseProject clone https://githu
 
 Open a new terminal, and enter:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 mdkir -p $HOME/bin
 ```
 
@@ -174,13 +174,13 @@ You are going to make two shortcuts.
 
 Start with: 
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano $HOME/bin/WwiseLauncher.sh
 ```
 
 Then paste this in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 #!/usr/bin/env bash
 export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
 exec wine "C:\Audiokinetic\Wwise Launcher.exe"
@@ -190,24 +190,24 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x $HOME/bin/WwiseLauncher.sh
 ```
 
 To make a desktop file:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano "$HOME/Desktop/Wwise Launcher.desktop"
 ```
 
 And paste in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 [Desktop Entry]
 Name=Wwise Project
 Type=Application
 Exec=$HOME/bin/WwiseLauncher.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/PD3WwiseProject/AudiokineticLauncher.png
+Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/AudiokineticLauncher.png
 StartupNotify=true
 Terminal=false
 ```
@@ -215,7 +215,7 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x "$HOME/Desktop/Wwise Launcher.desktop"
 ```
 
@@ -223,13 +223,13 @@ chmod +x "$HOME/Desktop/Wwise Launcher.desktop"
 
 Then to make another:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano $HOME/bin/WwiseProject.sh
 ```
 
 Then paste this in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 #!/usr/bin/env bash
 export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
 exec wine "C:\Audiokinetic\Wwise2023.1.15.8789\Authoring\x64\Release\bin\Wwise.exe" "C:\PD3WwiseProject\PAYDAY3.wproj"
@@ -239,24 +239,24 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x $HOME/bin/WwiseProject.sh
 ```
 
 To make a desktop file:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano "$HOME/Desktop/Wwise PAYDAY3 Project.desktop"
 ```
 
 And paste in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 [Desktop Entry]
 Name=Wwise PAYDAY3 Project
 Type=Application
 Exec=$HOME/bin/WwiseProject.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/PD3WwiseProject/Wwise-icon.png
+Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/Wwise-icon.png
 StartupNotify=true
 Terminal=false
 ```
@@ -264,7 +264,7 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x "$HOME/Desktop/Wwise PAYDAY3 Project.desktop"
 ```
 

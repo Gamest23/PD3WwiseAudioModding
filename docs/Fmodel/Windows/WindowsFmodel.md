@@ -1,14 +1,16 @@
 ---
-icon: Fmodel/fmodel
+icon: fontawesome/brands/windows
 ---
 
-# :Fmodel-fmodel: Fmodel
+# :Fmodel-fmodel: FModel
 
 ## Download
 
 Download Fmodel here: [fmodel.app](https://fmodel.app/)
 
 Extract the .exe file from the .zip file into a dedicated folder, located somewhere like your desktop.
+
+## Setup
 
 Open `FModel.exe`
 
@@ -44,18 +46,18 @@ And click OK.
 
 ## Mapping File
 
-Download the [Mapping File](dwn/PAYDAY3-5.5.4-0+UE5-unknown.usmap) (10/29/2026) and place it where the FModel.exe is located
-
-!!! warning
-    Mapping files can get outdated in a matter of a Payday 3 update. Latest versions can be either found here, the official [Modworkshop discord :simple-discord:](https://discord.gg/Eear4JW), part of the Modkit, or by generating your own. [See here for more details](https://payday3-modding.github.io/Documentation/payday3-modding/getting-started/fmodel-setup.html#_get_a_mappings_file)
+You can generate a .usmap with FModel locally.
 
 Click Settings at the top
 
 ![](img/Settings.png)
 
-Enable and add the Mapping file either by dragging the file onto it, or clicking the 3 dots and going to its directory.
+Enable and generate the Mapping file with the appropriate button.
 
-![](img/Mapping.png)
+![](img/GenerateMapping.png)
+
+!!! Warning
+    You need to generate a new Mapping file everytime Payday 3 updates.
 
 ## Our use case
 

@@ -4,20 +4,36 @@ icon: material/package-variant-closed
 
 ## Packing Project
 
+
+
 Click `Platforms`, then hover over `Windows`, and click `Package Project`
 
 ![](img/Package Project.png)
 
-It will prompt where you would like to Package the Project. I personally made a folder on my desktop named `UE5 Output` and direct it there everytime.
+=== ":fontawesome-brands-windows: Windows"
+
+    It will prompt where you would like to Package the Project. I personally made a folder on my desktop named `UE5 Output` and direct it there everytime.
+
+=== ":simple-linux: Linux"
+
+    It will prompt where you would like to Package the Project. Direct it to the previously created `UE5Output` folder at the root of the `C:` drive.
 
 This will prompt every time you do this, and you can have it output to the same folder every time.
 
 !!! note
     If this is your first time doing this, this may take a while.
 
-## Getting Ready for Usage
+## Getting Ready for Deployment
 
-Once the notification from Unreal Engine disapears, go to the folder you pointed it to previously.
+=== ":fontawesome-brands-windows: Windows"
+
+    Once the notification from Unreal Engine disapears, go to the folder you pointed it to previously.
+
+=== ":simple-linux: Linux"
+
+    Once the notification from Unreal Engine disapears, go to the folder you pointed it to previously in your file browser.
+
+    It'll be located in your `Home folder > WinePrefixes > PD3Modding > drive_c > UE5Output`
 
 Then go to:
 
@@ -43,47 +59,137 @@ Example:
 
 Before we can add this to Payday 3, we need the media/audio files.
 
-Right-Click the .pak file, and Unpack with Repak.
+=== ":fontawesome-brands-windows: Windows"
 
-![](img/Unpack.png)
+    Right-Click the .pak file, and Unpack with Repak.
 
-Then delete the .pak file.
+    ![](img/Unpack.png)
 
-Open the new folder, and you need to create several folders inside to match this directory:
+    Then delete the .pak file.
 
-`PAYDAY3 > Content > WwiseAudio`
+    Open the new folder, and you need to create several folders inside to match this directory:
 
-----
+    `PAYDAY3 > Content > WwiseAudio`
 
-Now, in a new file explorer instance, navigate to your Unreal Engine Project files. By default, it's located in:
+    ----
 
-`Documents > Unreal Projects > YourProjectName`
+    Now, in a new file explorer instance, navigate to your Unreal Engine Project files. By default, it's located in:
 
-Within your project's files, navigate to:
+    `Documents > Unreal Projects > YourProjectName`
 
-`Saved > Cooked > Windows > YourProjectName > Content > WwiseAudio`
+    Within your project's files, navigate to:
 
-You're going to copy the following folders:
+    `Saved > Cooked > Windows > YourProjectName > Content > WwiseAudio`
 
-`Event`
+    You're going to copy the following folders:
 
-`Events`
+    `Event`
 
-`Media`
+    `Events`
 
-To the WwiseAudio folder you made previously.
+    `Media`
 
-![](img/UE Project to Mod.png)
+    To the WwiseAudio folder you made previously.
 
-----
+    ----
 
-Now navigate back to where you originally unpacked the .pak file.
+    Now navigate back to where you originally unpacked the .pak file.
 
-Select the folder that is next to your `.utoc` and `.ucas`, Right-Click and `Pack with Repak`.
+    Select the folder that is next to your `.utoc` and `.ucas`, Right-Click and `Pack with Repak`.
 
-![](img/PackwithRepak.png)
+    ![](img/PackwithRepak.png)
 
-Then delete the folder.
+    Then delete the folder.
+
+=== ":simple-linux: Linux"
+
+    === ":material-arch: Arch"
+
+        Open a new terminal in the directory, and enter this command (replacing `<YOUR .pak FILE>` with the pak file name):
+
+        ``` { .sh .copy }
+        repak unpack <YOUR .pak FILE>
+        ```
+
+        Then delete the .pak file.
+
+        Open the new folder, and you need to create several folders inside to match this directory:
+
+        `PAYDAY3 > Content > WwiseAudio`
+
+        ----
+
+        Now, in a new file browser instance, navigate to your Unreal Engine Project files. By default, it's located in:
+
+        `Documents > Unreal Projects > YourProjectName`
+
+        Within your project's files, navigate to:
+
+        `Saved > Cooked > Windows > YourProjectName > Content > WwiseAudio`
+
+        You're going to copy the following folders:
+
+        `Event`
+
+        `Events`
+
+        `Media`
+
+        To the `WwiseAudio` folder you made previously.
+
+        ----
+
+        Now in the same terminal, enter this (replacing `<YOUR FOLDER>` with the unpacked folder name):
+
+        ``` { .sh .copy }
+        repak pak <YOUR FOLDER>
+        ```
+
+        Then delete the folder you packed.
+
+    === ":simple-ubuntu: :simple-fedora: Other"
+
+        Open a new terminal in the directory, and enter this command (replacing `<YOUR .pak FILE>` with the pak file name):
+
+        ``` { .sh .copy }
+        $HOME/WinePrefixes/PD3Modding/drive_c/repak/repak unpack <YOUR .pak FILE>
+        ```
+
+        Then delete the .pak file.
+
+        Open the new folder, and you need to create several folders inside to match this directory:
+
+        `PAYDAY3 > Content > WwiseAudio`
+
+        ----
+
+        Now, in a new file browser instance, navigate to your Unreal Engine Project files. By default, it's located in:
+
+        `Documents > Unreal Projects > YourProjectName`
+
+        Within your project's files, navigate to:
+
+        `Saved > Cooked > Windows > YourProjectName > Content > WwiseAudio`
+
+        You're going to copy the following folders:
+
+        `Event`
+
+        `Events`
+
+        `Media`
+
+        To the `WwiseAudio` folder you made previously.
+
+        ----
+
+        Now in the same terminal, enter this (replacing `<YOUR FOLDER>` with the unpacked folder name):
+
+        ``` { .sh .copy }
+        $HOME/WinePrefixes/PD3Modding/drive_c/repak/repak pak <YOUR FOLDER>
+        ```
+
+        Then delete the folder you packed.
 
 ## Testing
 

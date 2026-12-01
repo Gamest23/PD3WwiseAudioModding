@@ -13,6 +13,7 @@ repo_name = "Gamest23/PD3WwiseAudioModding"
 nav = [
   {"Home" = "index.md"},
   {"First Time Setup" = [
+    {"First Time Setup" = "First Time Setup/First Time Setup.md"},
     {"Windows" = [
       {"Windows" = "First Time Setup/First Time Setup Windows/Windows.md"},
       {"Visual Studio" = "First Time Setup/First Time Setup Windows/Visual Studio.md"},
@@ -29,7 +30,10 @@ nav = [
       {"Unreal Engine" = "First Time Setup/First Time Setup Linux/Unreal Engine.md"},
     ]}
   ]},
-  {"Fmodel" = "Fmodel/Fmodel.md" },
+  {"FModel" = [
+    { "Windows" = "Fmodel/Windows/WindowsFmodel.md"},
+    { "Linux" = "Fmodel/Linux/LinuxFmodel.md"},
+  ]},
   {"Wwise it up" =  [
     { "Wwise information" = "UsingWwise/WwiseInfo.md"},
     {"Structure" = "UsingWwise/Structure.md"},

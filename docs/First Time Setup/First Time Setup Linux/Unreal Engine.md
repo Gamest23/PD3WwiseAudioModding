@@ -12,26 +12,26 @@ Since Epic Games made it really difficult to get the Windows installer on Linux,
 
 Open a new terminal, and enter the WinePrefix previously created.
 
-??? "If you don't remember how"
-    ``` { .yaml .copy }
+??? Info "If you don't remember how"
+    ``` { .sh .copy }
     echo $SHELL
     ```
 
     If the output is /bin/fish:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     set -x WINEPREFIX ~/WinePrefixes/PD3Modding
     ```
 
     If the output is /bin/bash:
 
-    ``` { .yaml .copy }
+    ``` { .sh .copy }
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
 Then enter: 
 
-``` { .yaml .copy }
+``` { .sh .copy }
 wine <YOUR INSTALLER .exe>
 ```
 
@@ -46,7 +46,7 @@ Once you're logged in, I recommend that you disable:
 - Game Library
 - Notifications
 
-??? Image
+??? Abstract "Image"
     ![](img/EpicSettings.png)
 
 If it gives you a notification of "We are having trouble reconnecting you to Epic Games. Please check your internet connection." ignore it.
@@ -126,7 +126,7 @@ Close Unreal Engine, and Epic Games.
 
 Open a new terminal, and enter (if you haven't already):
 
-``` { .yaml .copy }
+``` { .sh .copy }
 mdkir -p $HOME/bin
 ```
 
@@ -136,13 +136,13 @@ You are going to make two shortcuts.
 
 Start with: 
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano $HOME/bin/UnrealEditor.sh
 ```
 
 Then paste this in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 #!/usr/bin/env bash
 export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
 exec wine "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe"
@@ -152,24 +152,24 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x $HOME/bin/UnrealEditor.sh
 ```
 
 To make a desktop file:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano "$HOME/Desktop/Unreal Editor.desktop"
 ```
 
 And paste in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 [Desktop Entry]
 Name=Unreal Editor
 Type=Application
 Exec=$HOME/bin/UnrealEditor.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Program Files/Epic Games/UE_5.5/Engine/Build/Mac/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png
+Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UE.png
 StartupNotify=true
 Terminal=false
 ```
@@ -177,7 +177,7 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x "$HOME/Desktop/Unreal Editor.desktop"
 ```
 
@@ -185,13 +185,13 @@ chmod +x "$HOME/Desktop/Unreal Editor.desktop"
 
 Start with: 
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano $HOME/bin/UnrealProject.sh
 ```
 
 Then paste this in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 #!/usr/bin/env bash
 export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
 exec wine "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe" "$HOME/Documents/Unreal Projects/PAYDAY3/PAYDAY3.uproject"
@@ -201,24 +201,24 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x $HOME/bin/UnrealProject.sh
 ```
 
 To make a desktop file:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 nano "$HOME/Desktop/Unreal PAYDAY3 Project.desktop"
 ```
 
 And paste in:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 [Desktop Entry]
 Name=Unreal PAYDAY3 Project
 Type=Application
 Exec=$HOME/bin/UnrealProject.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Program Files/Epic Games/UE_5.5/Engine/Build/Mac/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png
+Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UEPJ.png
 StartupNotify=true
 Terminal=false
 ```
@@ -226,7 +226,7 @@ Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
 Then do:
 
-``` { .yaml .copy }
+``` { .sh .copy }
 chmod +x "$HOME/Desktop/Unreal PAYDAY3 Project.desktop"
 ```
 

@@ -42,4 +42,8 @@ This entire process was tested and used on CachyOS :simple-cachyos:, an Arch :ma
 
 This process also **requires** sudo access on your linux device.
 
+## Tools to install
+
+[Linux-File-Converter-Addon :simple-github:](https://github.com/Lich-Corals/linux-file-converter-addon) to convert media files locally instead of relying on a website.
+
 [:simple-wine: Wine](Wine.md)
