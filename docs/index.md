@@ -6,9 +6,9 @@ icon: material/home
 
 # Welcome to the Payday 3 Wwise/Event Audio Modding Guide!
 
-Now Linux Friendly
+Now Linux Friendly :simple-linux:
 
-## Yes, it is important to read through and get an understanding for the reading material
+!!! Info "Yes, it is important to read through and get an understanding for the reading material"
 
 ### Benefits?
 
