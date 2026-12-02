@@ -32,7 +32,7 @@ The following fields need to be modified:
 ??? Info "Priority"
     This sets the load priority for assets. Higher the number, higher the priority.
 
-    ??? Example 
+    ??? Example
         Example: If `Mod1` had a priority of 3, and `Mod2` that replaces the same assets as `Mod1` had a priority of 4, Payday 3 will load `Mod2` assets instead of `Mod1`'s.
 
 ??? Info "Chunk ID"
@@ -52,7 +52,7 @@ In the Content Browser, go to the "WwiseAudio" folder and open the "Events" fold
 
 Either go folder by folder and find the Events :Wwise-event:. Or in the `Search Content` field, type "Event" and click `AK Audio Event`.
 
-Select the Events :Wwise-event:. Either by clicking on one, then ++ctrl++ clicking the others. Or press ++ctrl+a++ to select everthing.
+Select the Events :Wwise-event:. Either by clicking on one, then ++ctrl++ clicking the others. Or press ++ctrl+a++ to select everything.
 
 Then, click and drag them into the `Explicit Assets` field.
 

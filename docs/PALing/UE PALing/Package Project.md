@@ -4,15 +4,13 @@ icon: material/package-variant-closed
 
 ## Packing Project
 
-
-
 Click `Platforms`, then hover over `Windows`, and click `Package Project`
 
 ![](img/Package Project.png)
 
 === ":fontawesome-brands-windows: Windows"
 
-    It will prompt where you would like to Package the Project. I personally made a folder on my desktop named `UE5 Output` and direct it there everytime.
+    It will prompt where you would like to Package the Project. I personally made a folder on my desktop named `UE5 Output` and direct it there every time.
 
 === ":simple-linux: Linux"
 
@@ -27,11 +25,11 @@ This will prompt every time you do this, and you can have it output to the same 
 
 === ":fontawesome-brands-windows: Windows"
 
-    Once the notification from Unreal Engine disapears, go to the folder you pointed it to previously.
+    Once the notification from Unreal Engine disappears, go to the folder you pointed it to previously.
 
 === ":simple-linux: Linux"
 
-    Once the notification from Unreal Engine disapears, go to the folder you pointed it to previously in your file browser.
+    Once the notification from Unreal Engine disappears, go to the folder you pointed it to previously in your file browser.
 
     It'll be located in your `Home folder > WinePrefixes > PD3Modding > drive_c > UE5Output`
 

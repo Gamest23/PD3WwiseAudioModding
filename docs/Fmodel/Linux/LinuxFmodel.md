@@ -180,7 +180,7 @@ Enable and generate the Mapping file with the appropriate button.
 ![](img/GenerateMapping.png)
 
 !!! Warning
-    You need to generate a new Mapping file everytime Payday 3 updates.
+    You need to generate a new Mapping file every time Payday 3 updates.
 
 ## Our use case
 

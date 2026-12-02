@@ -14,14 +14,14 @@ icon: simple/linux
 There are 2 ways making mods at the moment.
 
 === "Blank UE Project"
-    - Doing this will not require the install of the [Payday 3 Modloader](https://modworkshop.net/mod/59255) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span> for end-users
-    - But will mark you as a modder for online games with the mod installed
+    - Doing this will not require the installation of the [Payday 3 Modloader](https://modworkshop.net/mod/59255) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span> for end-users
+    - But will mark you as a modded for online games with the mod installed
     - Uses at a minimum `98 GB`/`91.8 GiB` of storage
 
 === "Payday 3 Modkit"
 
-    - Doing this **will** require the install of the [Payday 3 Modloader](https://modworkshop.net/mod/59255) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span> for end-users
-    - But will **not** mark you as a modder for online games (as of right now)
+    - Doing this **will** require the installation of the [Payday 3 Modloader](https://modworkshop.net/mod/59255) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span> for end-users
+    - But will **not** mark you as a modded for online games (as of right now)
     - Uses at a minimum `82 GB`/`77 GiB` of storage
     - Will also have the benefits of Payday Mod loader such as:
         -  In-Game Mod Manager
@@ -29,8 +29,8 @@ There are 2 ways making mods at the moment.
         -  And more
     - Though mods that are replacing Base Game assets, may require for the mod to be "re-forged" with a new .jmap
 
-!!! info
-    Creating any jukebox add-on mods, will require the install of the Modkit
+!!! Info
+    Creating any jukebox add-on mods, will require the installation of the Modkit
 
 If you wish to use the Modkit, then follow the [Payday 3 Modding Documentation](https://payday3-modding.github.io/Documentation/payday3-modding/index.html) instead. You can still use this website to learn how to use Wwise and how to use it for specifically Payday 3. Start at [:simple-wwise: Wwise Information](../../UsingWwise/WwiseInfo.md) once you have it setup.
 

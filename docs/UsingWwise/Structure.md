@@ -16,20 +16,20 @@ We'll start with an example of how a vanilla Event looks (roughly).
 
 ![](img/graph.png)
 
-The example image shows a rough visual on the overall structure and behaviour of the options and containers. If you want to view it closer, you can right click on the image and open it in a new tab.
+The example image shows a rough visual on the overall structure and behavior of the options and containers. If you want to view it closer, you can Right-Click on the image and open it in a new tab.
 
 ??? Icons
-    ![Event](img/Event.png) Event
+    ![](img/Event.png) Event
 
-    ![SequenceContainer](img/Sequence%20Container.png) Sequence Container
+    ![](img/Sequence%20Container.png) Sequence Container
 
-    ![RandomContainer](img/Random%20Container.png) Random Container
+    ![](img/Random%20Container.png) Random Container
 
-    ![SoundVoice](img/Sound%20Voice.png) Sound Voice
+    ![](img/Sound%20Voice.png) Sound Voice
 
-    ![AudioBus](img/Audio%20Bus.png) Audio Bus
+    ![](img/Audio%20Bus.png) Audio Bus
 
-    ![Attenuation](img/Attenuation.png) Attenuation
+    ![](img/Attenuation.png) Attenuation
 
 === ":Wwise-event: Event"
     The Event in this example does one thing, play the Sequence Container.
@@ -64,12 +64,12 @@ The example image shows a rough visual on the overall structure and behaviour of
     ----
 
 === "Diffraction and Transmission"
-    This toggle option does one thing. Whether you want the audio to passthrough walls and floors or not. If you want the audio to respect walls and floors, enable it.
+    This toggle option does one thing. Whether you want the audio to pass-through walls and floors or not. If you want the audio to respect walls and floors, enable it.
 
     ----
 
-There is a lot to consider when making mods with Wwise, though at the same time it offers almost absolute control for your audio mods in behaviour completely.
+There is a lot to consider when making mods with Wwise, though at the same time it offers almost absolute control for your audio mods in behavior completely.
 
-You can truly do what you wish in the audio's volume and behaviour using this software. The guides listed on the left is to truly point the path of the Event that plays what you wish to replace, and general guidance for things such as Switches and States. What you do with it and how it behaves is completely up to you.
+You can truly do what you wish in the audio's volume and behavior using this software. The guides listed on the left is to truly point the path of the Event that plays what you wish to replace, and general guidance for things such as Switches and States. What you do with it and how it behaves is completely up to you.
 
-Using something like [PD3AudioModder](https://modworkshop.net/mod/51045) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span>, means (using the above image as an example) you are replacing the Sound Voice files only. The behaviour being up to what Starbreeze developers chose, not yours.
+Using something like [PD3AudioModder](https://modworkshop.net/mod/51045) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span>, means (using the above image as an example) you are replacing the Sound Voice files only. The behavior being up to what Starbreeze developers chose, not yours.

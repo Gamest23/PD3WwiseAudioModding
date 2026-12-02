@@ -14,13 +14,13 @@ Now Linux friendly :material-arch: :simple-ubuntu: :simple-fedora:
 
 “What are the benefits of replacing audio with Events instead of just using [PD3AudioModder](https://modworkshop.net/mod/51045) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span>?”
 
-To start, PD3AudioModder no longer works 100%. You can still theoritically still use the tool, though it's "convenience" factor is lost.
+To start, PD3AudioModder no longer works 100%. You can still theoretically still use the tool, though it's "convenience" factor is lost.
 
 You can see later on what "exactly" PD3AudioModder was doing/replacing, and how limiting it was.
 
-With Event replacing, the audio can be as long as you want, be fancy with transitions, custom list of audio to play in a sequencial list, control of which audio to play randomly, and more! 
+With Event replacing, the audio can be as long as you want, be fancy with transitions, custom list of audio to play in a sequential list, control of which audio to play randomly, and more! 
 
-It will also have the advantage of making audio mods smaller in size with compression methods built into Wwise.
+It will also have the advantage of making audio mods smaller with compression methods built into Wwise.
 
 ### Website Tips
 

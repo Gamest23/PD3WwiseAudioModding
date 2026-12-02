@@ -134,7 +134,7 @@ You are going to make two shortcuts.
 
 ### :lucide-corner-down-right: Unreal Editor
 
-Start with: 
+Start with:
 
 ``` { .sh .copy }
 nano $HOME/bin/UnrealEditor.sh
