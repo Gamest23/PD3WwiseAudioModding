@@ -2,13 +2,11 @@
 icon: material/microsoft-visual-studio
 ---
 
-# :material-microsoft-visual-studio: Visual Studio
-
-## Download & Install
+# :material-microsoft-visual-studio: Visual Studio 2022
 
 Download the installer [here :material-microsoft-visual-studio:](https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030:084c1b134b364f3f90596b7f7010f501)
 
-In a new terminal, set the WinePrefix.
+In a terminal, set the WinePrefix.
 
 ??? Info "If you don't remember how"
     ``` { .sh .copy }
@@ -27,10 +25,10 @@ In a new terminal, set the WinePrefix.
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
-Enter:
+In your Distro's terminal, enter the following (replacing the `<.exe FILE>` with the downloaded file):
 
 ``` { .sh .copy }
-wine <YOUR .exe INSTALLER>
+wine <.exe FILE>
 ```
 
 You can add the .exe directory by dragging and dropping the file onto the terminal.

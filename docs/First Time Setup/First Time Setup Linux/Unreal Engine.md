@@ -29,10 +29,10 @@ Open a new terminal, and enter the WinePrefix previously created.
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
-Then enter: 
+Then enter (replacing `<.exe FILE>` with the downloaded executable): 
 
 ``` { .sh .copy }
-wine <YOUR INSTALLER .exe>
+wine <.exe FILE>
 ```
 
 You can add the .exe directory by dragging and dropping the file onto the terminal.
@@ -124,7 +124,7 @@ Close Unreal Engine, and Epic Games.
 
 ## :fontawesome-solid-display: Creating Desktop Shortcuts
 
-Open a new terminal, and enter (if you haven't already):
+In your Distro's terminal, enter (if you haven't already):
 
 ``` { .sh .copy }
 mdkir -p $HOME/bin

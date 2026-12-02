@@ -104,6 +104,8 @@ Output matches which tab to use:
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
+!!! Info "When setting the WinePrefix, it is tied to that specific terminal instance. Not any other/new one."
+
 Opening winecfg, sets up the configuration of the WinePrefix. Install Wine Mono if it asks.
 
 ``` { .sh .copy }
@@ -114,7 +116,7 @@ Once the configuration opens, close it.
 
 ## Winetricks
 
-In the **same** terminal, enter the following in **this specific order**:
+In the **same** terminal that set the WinePrefix, enter the following in **this specific order**:
 
 ``` { .sh .copy }
 winetricks dotnet35
@@ -149,7 +151,7 @@ You can close/exit this terminal now.
 
 ## winmetadata
 
-To properly install Visual Studio 2022 :material-microsoft-visual-studio:, Wine needs some windows files. You do not need to install Windows 11 for this, we can grab the files we need from the [Windows 11 install .iso](https://www.microsoft.com/en-us/software-download/windows11)
+To properly install Visual Studio 2022 :material-microsoft-visual-studio:, Wine needs some Windows :fontawesome-brands-windows: files. You do not need to install Windows 11 for this, we can grab the files we need from the [Windows 11 install .iso](https://www.microsoft.com/en-us/software-download/windows11)
 
 Once it's downloaded, we need to extract it with 7z.
 
@@ -173,12 +175,10 @@ Install 7z:
     sudo dnf install p7zip p7zip-plugins
     ```
 
-Open a **new** terminal.
-
-To extract what we need from the .iso, enter the following (replacing the `<YOUR ISO FILE>`):
+To extract what we need from the .iso, enter the following (replacing the `<.iso FILE>` with the downloaded file):
 
 ``` { .sh .copy }
-7z x <YOUR ISO FILE> -r "*.wim" -o$HOME/Downloads/TEMP/Wim
+7z x <.iso FILE> -r "*.wim" -o$HOME/Downloads/TEMP/Wim
 ```
 
 You can add the .iso directory by dragging and dropping the file onto the terminal.
@@ -193,16 +193,14 @@ Then enter:
 cp -a $HOME/Downloads/TEMP/Winmd/1/Windows/System32/WinMetadata/ $HOME/WinePrefixes/PD3Modding/drive_c/windows/system32/WinMetadata/
 ```
 
-You can close/exit this terminal now.
-
 ## Icons
 
 Download the [icon pack](dwn/IconPack.zip)
 
-And enter:
+And enter (replacing the `<.zip FILE>` with the downloaded file):
 
 ``` { .sh .copy }
-7z x <ICON .zip> -o$HOME/WinePrefixes/PD3Modding/drive_c/Icons
+7z x <.zip FILE> -o$HOME/WinePrefixes/PD3Modding/drive_c/Icons
 ```
 
 You can add the .zip directory by dragging and dropping the file onto the terminal.
@@ -221,10 +219,10 @@ You can add the .zip directory by dragging and dropping the file onto the termin
 
     [repak :simple-github:](https://github.com/trumank/repak)
 
-    Then run (replacing `<YOUR .tar.xz FILE>` with the downloaded file):
+    Then run (replacing `<.tar.xz FILE>` with the downloaded file):
 
     ``` { .sh .copy }
-    tar -xf <YOUR .tar.xz FILE> -C $HOME/WinePrefixes/PD3Modding/drive_c
+    tar -xf <.tar.xz FILE> -C $HOME/WinePrefixes/PD3Modding/drive_c
     ```
 
     You can add the .tar.xz directory by dragging and dropping the file onto the terminal.

@@ -8,10 +8,10 @@ icon: simple/wwise
 
 Go ahead and download the [AudioKinetic Launcher :Icons-audiokinetic:](https://www.audiokinetic.com/en/download/). Yes, you do have to make an account with them to install and “activate” the launcher. (make sure to remember your login information, since you need it later)
 
-In a new terminal, enter the following (replacing `<YOUR .exe FILE>` with the downloaded executable):
+In your Distro's terminal, enter the following (replacing `<.exe FILE>` with the downloaded executable):
 
 ``` { .sh .copy }
-7z x <YOUR .exe FILE> -o$HOME/Downloads/TEMP/exe
+7z x <.exe FILE> -o$HOME/Downloads/TEMP/exe
 ```
 
 You can add the .exe directory by dragging and dropping the file onto the terminal.
@@ -45,7 +45,7 @@ Close/exit that terminal.
 
 ## Logging in
 
-In a new terminal, set the WinePrefix.
+In your Distro's terminal, set the WinePrefix.
 
 ??? Info "If you don't remember how"
     ``` { .sh .copy }
@@ -88,6 +88,8 @@ With Firefox, go to the `Console` tab. There should be a "Prevented navigation t
 
 The process may be similar with Chromium based browsers.
 
+----
+
 In a new terminal, set the WinePrefix.
 
 ??? Info "If you don't remember how"
@@ -114,6 +116,8 @@ wine 'C:\Audiokinetic\Wwise Launcher.exe' <YOUR URL>
 ```
 
 Once entered, close that terminal.
+
+----
 
 You should now be logged in. If you weren't, go through the process again.
 
@@ -153,15 +157,15 @@ Once it installs, close Audiokinetic Launcher and close the terminal.
 
 ## Wwise Project
 
-Download this epic [PD3WwiseProject](https://github.com/Gamest23/PD3WwiseProject/archive/refs/heads/main.zip) [:simple-github:](https://github.com/Gamest23/PD3WwiseProject) that is totally done right now.
+In your Distro's terminal, download this epic [PD3WwiseProject](https://github.com/Gamest23/PD3WwiseProject/archive/refs/heads/main.zip) [:simple-github:](https://github.com/Gamest23/PD3WwiseProject) that is totally done right now:
 
 ``` { .sh .copy }
-git -C $HOME/WinePrefixes/PD3Modding/drive_c/PD3WwiseProject clone https://github.com/Gamest23/PD3WwiseProject
+git -C $HOME/WinePrefixes/PD3Modding/drive_c clone https://github.com/Gamest23/PD3WwiseProject
 ```
 
 ## :fontawesome-solid-display: Create desktop shortcuts
 
-Open a new terminal, and enter:
+In your Distro's terminal, enter:
 
 ``` { .sh .copy }
 mdkir -p $HOME/bin

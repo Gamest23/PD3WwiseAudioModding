@@ -7,6 +7,8 @@ icon: simple/linux
 !!! Warning
     I do not recommend you use an "Immutable Linux Distro", such as Bazzite :Icons-bazzite: or SteamOS :simple-steam:. The guide does not support those types of Linux Distros.
 
+    This guide does not support ARM/arm64 processors.
+
 ## Blank Project or PDML?
 
 There are 2 ways making mods at the moment.
@@ -20,7 +22,7 @@ There are 2 ways making mods at the moment.
 
     - Doing this **will** require the install of the [Payday 3 Modloader](https://modworkshop.net/mod/59255) <span class="dark">:Icons-mws_logo_white:</span><span class="light">:Icons-mws_logo_black:</span> for end-users
     - But will **not** mark you as a modder for online games (as of right now)
-    - Uses at a minimum of `82 GB`/`77 GiB` of storage
+    - Uses at a minimum `82 GB`/`77 GiB` of storage
     - Will also have the benefits of Payday Mod loader such as:
         -  In-Game Mod Manager
         -  Integrated Mod Settings
@@ -45,5 +47,7 @@ This process also **requires** sudo access on your linux device.
 ## Tools to install
 
 [Linux-File-Converter-Addon :simple-github:](https://github.com/Lich-Corals/linux-file-converter-addon) to convert media files locally instead of relying on a website.
+
+----
 
 [:simple-wine: Wine](Wine.md)

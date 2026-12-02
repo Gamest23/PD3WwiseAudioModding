@@ -2,9 +2,7 @@
 icon: material/microsoft-visual-studio
 ---
 
-# :material-microsoft-visual-studio: Visual Studio
-
-## Download & Install
+# :material-microsoft-visual-studio: Visual Studio 2022
 
 Download the installer [here :material-microsoft-visual-studio:](https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030:084c1b134b364f3f90596b7f7010f501)
 

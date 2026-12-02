@@ -6,12 +6,13 @@ icon: fontawesome/solid/chart-pie
 
 ## Making a Data Asset
 
-??? "If this is your first time"
+??? Info "If this is your first time"
     I recommend you create a folder in "Content" named: `YourUserName_PAL` and placing all of your PALs there.
 
-    For example, if I made this folder, I would name it: `Gamest23_PAL`
+    ??? Example 
+        If I made this folder, I would name it: `Gamest23_PAL`
 
-    ![](img/PALFolder.png)
+        ![](img/PALFolder.png)
 
 Either Right-Click on an empty space, or click `+ ADD`
 
@@ -28,13 +29,14 @@ Name it whatever you wish, and open it by Double-Clicking on the new Asset.
 
 The following fields need to be modified:
 
-??? Priority
-    This sets the load priority for assets, higher the number, higher the priority.
+??? Info "Priority"
+    This sets the load priority for assets. Higher the number, higher the priority.
 
-    For example: if `Mod1` had a priority of 3, and `Mod2` that replaces the same assets as `Mod1` had a priority of 4, Payday 3 will load `Mod2` assets instead of `Mod1`'s.
+    ??? Example 
+        Example: If `Mod1` had a priority of 3, and `Mod2` that replaces the same assets as `Mod1` had a priority of 4, Payday 3 will load `Mod2` assets instead of `Mod1`'s.
 
-??? "Chunk ID"
-    This field is to be set a number above zero, and to **not** conflict/share with other local PAL's Chunk ID. You don't have to worry with this conflicting with mods *outside* your project. This assigns the ID to the cooked assets and needs to be remembered later.
+??? Info "Chunk ID"
+    This field is to be set a number above `zero`, and to **not** conflict/share with other local PAL's Chunk ID. You don't have to worry with this conflicting with mods *outside* your project. This assigns the ID to the cooked assets and needs to be remembered later.
 
 `Cook Rule` Needs to be set to `Always Cook`
 

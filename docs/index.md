@@ -6,7 +6,7 @@ icon: material/home
 
 # Welcome to the Payday 3 Wwise/Event Audio Modding Guide!
 
-Now Linux Friendly :simple-linux:
+Now Linux friendly :material-arch: :simple-ubuntu: :simple-fedora:
 
 !!! Info "Yes, it is important to read through and get an understanding for the reading material"
 
