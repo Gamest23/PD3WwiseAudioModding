@@ -6,7 +6,9 @@ icon: simple/wine
 
 ## Installing Wine
 
-Version 11.0 (stable branch) is what the guide uses, as it is the most reliable.
+Version 11.23 (development branch) is what the guide uses.
+
+!!! Warning "Using Wine on the Development branch means Wine is constantly being updated. As a result this guide becomes irrelevant until I fix"
 
 Installing Wine will vary depending on the Linux used:
 
@@ -14,27 +16,11 @@ Installing Wine will vary depending on the Linux used:
 
     By default, pacman will install the latest, development, version of wine.
 
-    To install specifically version 11.0 run this:
+    To install run this:
 
     ``` { .sh .copy }
-    sudo pacman -U https://archive.archlinux.org/packages/w/wine/wine-11.0-1-x86_64.pkg.tar.zst
+    sudo pacman -S wine winetricks
     ```
-
-    If you still have wine installed, remove it:
-
-    ``` { .sh .copy }
-    sudo pacman -Rns wine
-    ```
-
-    Then:
-    
-    ``` { .sh .copy }
-    sudo pacman -S winetricks
-    ```
-    
-    To ensure that wine won't get updated, you need to edit `/etc/pacman.conf`
-    
-    See more on the [Official Wiki](https://wiki.archlinux.org/title/Pacman#Skip_package_from_being_upgraded)
 
     ----
 
@@ -48,30 +34,12 @@ Installing Wine will vary depending on the Linux used:
 
     By default, dnf will install the latest, development, version of wine.
 
-    First install (if you haven't already) versionlock: 
-    
-    ``` { .sh .copy }
-    sudo dnf install 'dnf-command(versionlock)'
-    ```
-
-    To specifically install 11.0 run this:
+    To install run this:
 
     ``` { .sh .copy }
-    sudo dnf install wine-11.0-3.fc44
+    sudo dnf install wine winetricks
     ```
 
-    Then (this only applies after a restart): 
-    
-    ``` { .sh .copy }
-    sudo dnf versionlock add wine
-    ```
-
-    Then: 
-    
-    ``` { .sh .copy }
-    sudo dnf install winetricks
-    ```
-    
     ----
 
 
@@ -106,40 +74,18 @@ Output matches which tab to use:
 
 !!! Info "When setting the WinePrefix, it is tied to that specific terminal instance. Not any other/new one."
 
-Opening winecfg, sets up the configuration of the WinePrefix. Install Wine Mono if it asks.
+Set up the configuration of the WinePrefix. Install Wine Mono if it asks.
 
 ``` { .sh .copy }
-winecfg
+wineboot -u
 ```
-
-Once the configuration opens, close it.
 
 ## Winetricks
 
 In the **same** terminal that set the WinePrefix, enter the following in **this specific order**:
 
 ``` { .sh .copy }
-winetricks dotnet35
-```
-
-``` { .sh .copy }
-winetricks dotnet35sp1
-```
-
-``` { .sh .copy }
-winetricks dotnet40
-```
-
-``` { .sh .copy }
-winetricks dotnet48
-```
-
-``` { .sh .copy }
-winetricks dxvk
-```
-
-``` { .sh .copy }
-winecfg -v win10
+winetricks dotnet35 dotnet35sp1 dotnet40 dotnet48 vcrun2022 corefonts dxvk && winecfg -v win10
 ```
 
 Some of the installers may fail, this is fine.
@@ -190,7 +136,11 @@ Then enter:
 ```
 
 ``` { .sh .copy }
-cp -a $HOME/Downloads/TEMP/Winmd/1/Windows/System32/WinMetadata/ $HOME/WinePrefixes/PD3Modding/drive_c/windows/system32/WinMetadata/
+cp -a $HOME/Downloads/TEMP/Winmd/1/Windows/System32/WinMetadata/*.winmd $HOME/WinePrefixes/PD3Modding/drive_c/windows/system32/winmetadata/
+```
+
+``` { .sh .copy }
+cp -a $HOME/Downloads/TEMP/Winmd/1/Windows/SysWOW64/WinMetadata/*.winmd $HOME/WinePrefixes/PD3Modding/drive_c/windows/syswow64/winmetadata/
 ```
 
 ## Icons

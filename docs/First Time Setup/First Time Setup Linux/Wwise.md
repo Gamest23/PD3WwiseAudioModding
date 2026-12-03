@@ -28,11 +28,7 @@ Open the directory in the terminal, you can right click on an empty space inside
 Then enter:
 
 ``` { .sh .copy }
-7z x app-64.7z -o$HOME/Downloads/TEMP/Audiokinetic
-```
-
-``` { .sh .copy }
-cp -a $HOME/Downloads/TEMP/Audiokinetic $HOME/WinePrefixes/PD3Modding/drive_c/Audiokinetic
+7z x app-64.7z -o$HOME/WinePrefixes/PD3Modding/drive_c/Audiokinetic
 ```
 
 And delete that TEMP folder:
@@ -109,7 +105,7 @@ In a new terminal, set the WinePrefix.
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
-Then enter (replacing `<YOUR URL>` from the previous steps):
+Then enter (replacing `<YOUR URL>` from the previous steps, not including the ""):
 
 ``` { .sh .copy }
 wine 'C:\Audiokinetic\Wwise Launcher.exe' <YOUR URL>
