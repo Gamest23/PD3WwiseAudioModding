@@ -4,7 +4,7 @@ icon: simple/unrealengine
 
 # PAL-ing Your Mod
 
-!!! Warning "This Section is for an empty Unreal Project only"
+!!! Danger "This Section is for an empty Unreal Project only"
 
 ## :simple-wwise: Generate Soundbanks...
 
@@ -22,9 +22,6 @@ icon: simple/unrealengine
 
     ![](img/Events Folder.png)
 
-    !!! info
-        If you already have an Events folder within the WwiseAudio directory, and this is your second time making a mod. Delete the Events folder within WwiseAudio, or move it somewhere else.
-
 === ":simple-linux: Linux"
 
     In Wwise, press ++shift+b++
@@ -37,8 +34,8 @@ icon: simple/unrealengine
 
     ![](img/Events Folder.png)
 
-    !!! info
-        If you already have an Events folder within the WwiseAudio directory, and this is your second time making a mod. Delete the Events folder within WwiseAudio, or move it somewhere else.
+!!! info
+    If you already have an Events folder within the WwiseAudio directory, and this is your second time making a mod. Delete the Events folder within WwiseAudio, or move it somewhere else.
 
 
 ----
@@ -125,8 +122,8 @@ Click `Platforms`, then hover over `Windows`, and click `Package Project`
 
 This will prompt every time you do this, and you can have it output to the same folder every time.
 
-!!! note
-    If this is your first time doing this, this may take a while.
+!!! Info "If this is your first time doing this, this may take a while."
+ 
 
 ### :lucide-corner-down-right: Getting Ready for Deployment
 
@@ -210,11 +207,13 @@ Before we can add this to Payday 3, we need the media/audio files.
 
     === ":material-arch: Arch"
 
-        Open a new terminal in the directory, and enter this command (replacing `<YOUR .pak FILE>` with the pak file name):
+        Open a new terminal in the directory, and enter this command (replacing `<.pak FILE>` with the pak file name):
 
         ``` { .sh .copy }
-        repak unpack <YOUR .pak FILE>
+        repak unpack <.pak FILE>
         ```
+
+        You can add the .pak directory by dragging and dropping the file onto the terminal.
 
         Then delete the .pak file.
 
@@ -254,11 +253,13 @@ Before we can add this to Payday 3, we need the media/audio files.
 
     === ":simple-ubuntu: :simple-fedora: Other"
 
-        Open a new terminal in the directory, and enter this command (replacing `<YOUR .pak FILE>` with the pak file name):
+        Open a new terminal in the directory, and enter this command (replacing `<.pak FILE>` with the pak file name):
 
         ``` { .sh .copy }
-        $HOME/WinePrefixes/PD3Modding/drive_c/repak/repak unpack <YOUR .pak FILE>
+        $HOME/WinePrefixes/PD3Modding/drive_c/repak/repak unpack <.pak FILE>
         ```
+
+        You can add the .pak directory by dragging and dropping the file onto the terminal.
 
         Then delete the .pak file.
 
@@ -288,11 +289,13 @@ Before we can add this to Payday 3, we need the media/audio files.
 
         ----
 
-        Now in the same terminal, enter this (replacing `<YOUR FOLDER>` with the unpacked folder name):
+        Now in the same terminal, enter this (replacing `<FOLDER>` with the unpacked folder name):
 
         ``` { .sh .copy }
-        $HOME/WinePrefixes/PD3Modding/drive_c/repak/repak pak <YOUR FOLDER>
+        $HOME/WinePrefixes/PD3Modding/drive_c/repak/repak pak <FOLDER>
         ```
+
+        You can add the Folder directory by dragging and dropping the folder onto the terminal.
 
         Then delete the folder you packed.
 
@@ -304,7 +307,7 @@ Put your mod's main folder (the folder you made, and placed files inside) to:
 
 Create the folder `~mods` if you don't have one.
 
-??? "If you do not know where Payday 3 is installed on your device"
+??? Question "If you do not know where Payday 3 is installed on your device"
 
     Go to your Steam Library and Right-Click on Payday 3. Then hover over `Manage`, then click `Browse local files`
 

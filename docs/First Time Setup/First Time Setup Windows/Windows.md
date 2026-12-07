@@ -25,11 +25,9 @@ There are 2 ways making mods at the moment.
         -  And more
     - Though mods that are replacing Base Game assets, may require for the mod to be "re-forged" with a new .jmap
 
-!!! note
-    You could install apps/project files like the Unreal Engine, Wwise Project, and Unreal Projects somewhere other than the C: drive. Though errors you may encounter will require some low-level PC knowledge to be fixed.
+!!! Note "You could install apps/project files like the Unreal Engine, Wwise Project, and Unreal Projects somewhere other than the C: drive. Though errors you may encounter will require some low-level PC knowledge to be fixed."
 
-!!! info
-    Creating any jukebox add-on mods, will require the install of the Modkit
+!!! Info "Creating any jukebox add-on mods, will require the install of the Modkit"
 
 If you wish to use the Modkit, then follow the [Payday 3 Modding Documentation](https://payday3-modding.github.io/Documentation/payday3-modding/index.html) instead. You can still use this website to learn how to use Wwise and how to use it for specifically Payday 3. Start at [:simple-wwise: Wwise Information](../../UsingWwise/WwiseInfo.md) once you have it setup.
 
