@@ -149,7 +149,7 @@ Download the [icon pack](dwn/IconPack.zip)
 And enter (replacing the `<.zip FILE>` with the downloaded file):
 
 ``` { .sh .copy }
-7z x <.zip FILE> -o$HOME/WinePrefixes/PD3Modding/drive_c/Icons
+sudo 7z x <.zip FILE> -o/usr/share/icons/PD3MIcons
 ```
 
 You can add the .zip directory by dragging and dropping the file onto the terminal.

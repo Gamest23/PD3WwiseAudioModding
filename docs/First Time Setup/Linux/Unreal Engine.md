@@ -185,7 +185,7 @@ You are going to make two shortcuts.
     Name=Unreal Editor
     Type=Application
     Exec=$HOME/bin/UnrealEditor.sh
-    Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UE.png
+    Icon=/usr/share/icons/PD3MIcons/UE.png
     StartupNotify=true
     Terminal=false
     ```
@@ -240,7 +240,7 @@ You are going to make two shortcuts.
     Name=Unreal PAYDAY3 Project
     Type=Application
     Exec=$HOME/bin/UnrealProject.sh
-    Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UEPJ.png
+    Icon=/usr/share/icons/PD3MIcons/UEPJ.png
     StartupNotify=true
     Terminal=false
     ```

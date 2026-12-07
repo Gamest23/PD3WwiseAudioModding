@@ -210,9 +210,9 @@ And paste in:
 Name=Wwise Project
 Type=Application
 Exec=$HOME/bin/WwiseLauncher.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/AudiokineticLauncher.png
+Icon=/usr/share/icons/PD3MIcons/AudiokineticLauncher.png
 StartupNotify=true
-Terminal=false
+Terminal=true
 ```
 Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
@@ -259,7 +259,7 @@ And paste in:
 Name=Wwise PAYDAY3 Project
 Type=Application
 Exec=$HOME/bin/WwiseProject.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/Wwise-icon.png
+Icon=/usr/share/icons/PD3MIcons/Wwise-icon.png
 StartupNotify=true
 Terminal=false
 ```

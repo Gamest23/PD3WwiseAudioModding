@@ -103,7 +103,7 @@ And paste in:
 Name=FModel
 Type=Application
 Exec=$HOME/bin/Fmodel.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/IconPack/FModel-icon.png
+Icon=/usr/share/icons/PD3MIcons/FModel-icon.png
 StartupNotify=true
 Terminal=false
 ```
