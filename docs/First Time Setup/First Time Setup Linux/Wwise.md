@@ -85,7 +85,7 @@ With Firefox, go to the `Console` tab. There should be a "Prevented navigation t
 
 ![](img/WwiseURL.png)
 
-The process may be similar with Chromium based browsers.
+The process may be similar with Chromium :simple-googlechrome: based browsers.
 
 ----
 

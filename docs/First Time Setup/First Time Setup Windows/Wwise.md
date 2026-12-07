@@ -10,7 +10,7 @@ Go ahead and install the [AudioKinetic Launcher :Icons-audiokinetic:](https://ww
 
 Once you can download the .exe file, open it and go through the installer.
 
-With the launcher installed and now open, click the “Log in” option at the top right of the app to login. Make sure the “Keep me logged in” option has a blue checkmark.
+With the launcher installed and now open, click the “Log in” option at the top right of the app to login. Make sure the “Keep me logged in” option has a blue check mark.
 
 On the left side, there is a Wwise tab, click it
 

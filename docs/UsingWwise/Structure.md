@@ -42,7 +42,7 @@ The example image shows a rough visual on the overall structure and behavior of 
     ----
 
 === ":Wwise-randomcontainer: The Random Container(s)"
-    They play a playlist, though in this case it plays *one* of them randomly and ends. This is the behaviour by default.
+    They play a playlist, though in this case it plays *one* of them randomly and ends. This is the behavior by default.
 
     ----
 

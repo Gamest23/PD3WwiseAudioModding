@@ -156,7 +156,7 @@ And under Wwise Project, make sure it points to the previously downloaded projec
 
 Then click Integrate.
 
-Once it's completed, go to your Unreal Engine project in file explorer. By default it's located in `Documnets/Unreal Projects`
+Once it's completed, go to your Unreal Engine project in file explorer. By default it's located in `Documents/Unreal Projects`
 
 ### :lucide-corner-down-right: Visual Studio Files
 
