@@ -19,11 +19,11 @@ Go into the Events tab, and make a new Work Unit under the folder "Events". Name
 
 Then inside that new Work Unit, make a new Event and name it after the music you plan on using.
 
-![MusicEvents](img/Jukebox%20Events.png)
+![](img/Jukebox%20Events.png)
 
 An example of this:
 
-![ExampleEvent](img/Jukebox%20Events%20Example.png)
+![](img/Jukebox%20Events%20Example.png)
 
 We'll come back to this event later.
 
@@ -43,7 +43,7 @@ Then make at least 4 Music Playlist Containers[^3^][3], each named:
 
 - Stealth
 
-![ExampleMusicSwitch](img/Example%20Music%20Switch.png)
+![](img/Example%20Music%20Switch.png)
 
 If you believe you can do stealth suspense with your music, then add the needed amount of stages that would fit your music:
 
@@ -59,13 +59,13 @@ If you believe you can do stealth suspense with your music, then add the needed 
 
 If you are using these, then remove the Stealth Music Playlist Container you made.
 
-![ExampleWithSuspense](img/Example%20Music%20Switch%20WithSuspense.png)
+![](img/Example%20Music%20Switch%20WithSuspense.png)
 
 Selecting the Music Switch Container you made, you should see a menu like this:
 
 If you don't, press ++left-shift+w++
 
-![EditorView](img/Music%20Switch%20Container%20View.png)
+![](img/Music%20Switch%20Container%20View.png)
 
 
 Underneath "Add Generic Path", there are two arrows >>
@@ -76,19 +76,19 @@ Switch Groups >
 
 Click on music_switch
 
-![musicSwitchSelect](img/Music%20Switch%20Selection.png)
+![](img/Music%20Switch%20Selection.png)
 
 With the new switches added, select all of them, click and drag them to the lower half of the editor. Make sure you don't also have "music_switch" selected as well.
 
-![dragit](img/ClickandDrag.png)
+![](img/ClickandDrag.png)
 
 You can see the names of the switches on the left, and on the very right of them you can see three dots "..."
 
 Click on the three dots for a switch, and navigate to its similarly named Music Playlist Container[^3^][3].
 
-![navigation](img/TheThreeDots.png)
+![](img/TheThreeDots.png)
 
-![Selection](img/MusicPlaylistContainer.png)
+![](img/MusicPlaylistContainer.png)
 
 Select the correct one, and click OK.
 
@@ -100,13 +100,13 @@ The output bus needs to be changed in order for proper play in-game.
 
 With the Music Switch Container[^3^][3] selected, find this field:
 
-![outputbus](img/OutputBus.png)
+![](img/OutputBus.png)
 
 Click on the 3 dots next to it, and navigate to:
 
 Master-Mixer Hierarchy > Default Work Unit > Master Audio Bus > Main
 
-![MusicOutput](img/MusicOutput.png)
+![](img/MusicOutput.png)
 
 Select Music and click OK
 
@@ -122,7 +122,7 @@ Once your audio is imported to their proper Containers, click on one of the Musi
 
 You need to click and drag your imported Music Segments[^3^][3], into the Music Playlist Editor[^3^][3].
 
-![ExampleGif](img/image13.gif)
+![](img/image13.gif)
 
 The Container plays the audio in order from top to bottom by default. So go ahead and organize it if you have multiple audio files playing, like an intro and loop if you have them.
 
@@ -130,7 +130,7 @@ To the right side of the Music Segments[^3^][3] inside the editor is a "Loop Cou
 
 You do need to at least make one of the Music Segments[^3^][3] loop indefinitely, to avoid it stopping when it runs out of runtime.
 
-![Loop](img/ChangetheLoop.png)
+![](img/ChangetheLoop.png)
 
 You need to do this to the other Music Playlist Containers.
 
@@ -142,21 +142,21 @@ Transitions is the controlled behavior whenever the game changes states. Like wh
 
 Going into the Transitions tab, here you can either be creative with this, or do the fastest/lazy way.
 
-![Tab](img/Transitions%20Tab.png)
+![](img/Transitions%20Tab.png)
 
 The transition that it comes with, is the default/fallback. Whenever there isn't a dedicated transition, it will use this instead.
 
-![DefaultTransition](img/DefaultTransition.png)
+![](img/DefaultTransition.png)
 
 You can create more Transitions on the right side.
 
-![Create](img/Create%20Transition.png)
+![](img/Create%20Transition.png)
 
 With new Transitions, you can select its source with the >>, which can either be a Container or Music Segment. And select a Destination.
 
 The different sections, do different actions. You can see this when having a Transition selected.
 
-![Options](img/Sections.png)
+![](img/Sections.png)
 
 ??? "Transition Options"
 
@@ -190,7 +190,7 @@ To see your transitions in action, you can use the wwise player with the Music S
 
 With the Switches tab open, you can change the current switch with the drop down menu. You can do this while the Container is currently playing, and is required to hear what the transitions sound like.
 
-![example](img/wwise%20player%20example.png)
+![](img/wwise%20player%20example.png)
 
 Take your time to make this as perfect as you want it.
 
@@ -198,7 +198,7 @@ Take your time to make this as perfect as you want it.
 
 Open the event that was created previously, a window like this should be open:
 
-![ExampleImage](img/Event.png)
+![](img/Event.png)
 
 On the bottom left, there's an option to "Add >>". Click on it, and click "Browse Object..."
 
@@ -210,4 +210,4 @@ Once you find it, select and press OK.
 
 Press ++ctrl+s++ to save, and open the Unreal Engine Project you downloaded in First Time Setup[^1^][1]
 
-Proceed to "[Forging Your Heist Track Jukebox Mod](../PALing/UE%20Jukebox%20PALing/Making%20it%20an%20Add-on.md)"
+Proceed to "[:material-music-box-multiple: Heist Music (Jukebox)](../PALing/UE Jukebox PALing/Forging Your Mod.md)"

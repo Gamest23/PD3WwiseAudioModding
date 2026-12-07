@@ -1,8 +1,10 @@
 ---
-icon: simple/unrealengine
+icon: material/music-box-multiple
 ---
 
-# Making it an Add-on (MODKIT REQUIRED)
+# Making it an Add-on
+
+!!! Danger "Modkit Required"
 
 ## Dependencies
 
@@ -23,7 +25,7 @@ After this, you will need to delete the DA of the Track as, currently, creating 
 
 ## Creating The Menu Track Data Asset
 
-Right click on the empty space in your mod's content folder, and click `Data Asset` under Miscellanous
+Right click on the empty space in your mod's content folder, and click `Data Asset` under Miscellaneous
 
 ![Data Asset](img/Create_DataAsset.png)
 

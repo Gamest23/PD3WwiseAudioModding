@@ -110,17 +110,9 @@ nav = [
     {"Heist Music (Jukebox)" = "Music/Updated Heist Jukebox.md"},
   ]},
   {"PAL-ing Your Mod" = [
-    {"Generic Audio Mod" = [
-      {"Generate Soundbanks" = "PALing/UE PALing/Generate Soundbanks.md"},
-      {"Making a PAL" = "PALing/UE PALing/Making a PAL.md"},
-      {"Package Project" = "PALing/UE PALing/Package Project.md"},
-    ]},
-    {"Main Menu (Jukebox)" = [
-      {"Making it an Add-on" = "PALing/UE Main Menu PALing/Making it an Add-on.md"},
-    ]},
-    {"Heist Music (Jukebox)" = [
-      {"Making it an Add-on" = "PALing/UE Jukebox PALing/Making it an Add-on.md"},
-    ]},
+    {"Generic Audio Mod" = "PALing/Generic/Creating Your Mod.md"},
+    {"Main Menu (Jukebox)" = "PALing/UE Main Menu PALing/Forging Your Mod.md"},
+    {"Heist Music (Jukebox)" = "PALing/UE Jukebox PALing/Forging Your Mod.md"},
   ]},
 ]
 
