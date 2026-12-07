@@ -4,7 +4,7 @@ icon: simple/linux
 
 # :Fmodel-fmodel: FModel
 
-!!! Note "This guide is under the impression you went through the [:simple-linux: first time setup](../../First Time Setup/First Time Setup Linux/Linux.md)"
+!!! Note "This guide is under the impression you went through the [:simple-linux: first time setup](../../First Time Setup/Linux/Linux.md)"
 
 !!! Warning
     FModel does not operate 100% with Wine. 

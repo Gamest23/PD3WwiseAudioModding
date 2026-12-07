@@ -30,9 +30,9 @@ If you find some of the images hard to see, you can Right-Click on them and "Ope
 
 === ":fontawesome-brands-windows: Windows"
 
-    [:fontawesome-brands-windows: First Time Setup](./First Time Setup/First Time Setup Windows/Windows.md)
+    [:fontawesome-brands-windows: First Time Setup](./First Time Setup/Windows/Windows.md)
 
 
 === ":simple-linux: Linux"
 
-    [:simple-linux: First Time Setup](./First Time Setup/First Time Setup Linux/Linux.md)
+    [:simple-linux: First Time Setup](./First Time Setup/Linux/Linux.md)
