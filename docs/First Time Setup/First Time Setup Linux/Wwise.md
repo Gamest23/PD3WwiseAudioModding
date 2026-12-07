@@ -4,7 +4,10 @@ icon: simple/wwise
 
 # :simple-wwise: Wwise
 
-## Extracting a .exe
+??? Info "Do not install Visual Studio 2022 :material-microsoft-visual-studio: before Wwise"
+    For some strange reason, when installing Visual Studio 2022 :material-microsoft-visual-studio: before Wwise, will blind the installer of dotnet48.
+
+## Extracting the .exe
 
 Go ahead and download the [AudioKinetic Launcher :Icons-audiokinetic:](https://www.audiokinetic.com/en/download/). Yes, you do have to make an account with them to install and “activate” the launcher. (make sure to remember your login information, since you need it later)
 
@@ -270,4 +273,4 @@ chmod +x "$HOME/Desktop/Wwise PAYDAY3 Project.desktop"
 
 ----
 
-[:simple-unrealengine: Unreal Engine](Unreal Engine.md)
+[:material-microsoft-visual-studio: Visual Studio](Visual Studio.md)

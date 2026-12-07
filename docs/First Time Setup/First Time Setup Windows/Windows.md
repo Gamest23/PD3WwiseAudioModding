@@ -49,4 +49,4 @@ Even though modding no longer uses just .pak files, it's still required to have 
 
 ----
 
-[:material-microsoft-visual-studio: Installing Visual Studio 2022](../First%20Time%20Setup%20Windows/Visual%20Studio.md)
+[:simple-wwise: Wwise](./Wwise.md)

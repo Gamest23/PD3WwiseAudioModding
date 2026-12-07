@@ -4,77 +4,91 @@ icon: simple/unrealengine
 
 # :simple-unrealengine: Unreal Engine
 
-## :simple-epicgames: Epic Games
+## :simple-epicgames: Epic Games launcher
 
-Yes, we do need to install the Windows version of Epic Games.
+Yes, we do need to install the Windows version of Epic Games. The "native" Epic Games launcher does not give the option to install the Windows version of Unreal Engine.
 
-Since Epic Games made it really difficult to get the Windows installer on Linux, [Click Here](http://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.exe) to download it instead.
+===  ":simple-epicgames: Stable"
 
-Open a new terminal, and enter the WinePrefix previously created.
+    Since Epic Games made it really difficult to get the Windows installer on Linux, [Click Here](http://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.exe) to download it instead.
 
-??? Info "If you don't remember how"
+    Open a new terminal, and enter the WinePrefix previously created.
+
+    ??? Info "If you don't remember how"
+        ``` { .sh .copy }
+        echo $SHELL
+        ```
+
+        If the output is /bin/fish:
+
+        ``` { .sh .copy }
+        set -x WINEPREFIX ~/WinePrefixes/PD3Modding
+        ```
+
+        If the output is /bin/bash:
+
+        ``` { .sh .copy }
+        export WINEPREFIX=~/WinePrefixes/PD3Modding
+        ```
+
+    Then enter (replacing `<.exe FILE>` with the downloaded executable): 
+
     ``` { .sh .copy }
-    echo $SHELL
+    wine <.exe FILE>
     ```
 
-    If the output is /bin/fish:
+    You can add the .exe directory by dragging and dropping the file onto the terminal.
 
-    ``` { .sh .copy }
-    set -x WINEPREFIX ~/WinePrefixes/PD3Modding
-    ```
+    Go through and log in like usual.
 
-    If the output is /bin/bash:
+    Once you're logged in, I recommend that you disable:
 
-    ``` { .sh .copy }
-    export WINEPREFIX=~/WinePrefixes/PD3Modding
-    ```
+    - Minimize to System Tray
+    - Run When My Computer Starts
+    - Game Library
+    - Notifications
 
-Then enter (replacing `<.exe FILE>` with the downloaded executable): 
+    ??? Example "Example image"
+        ![](img/EpicSettings.png)
 
-``` { .sh .copy }
-wine <.exe FILE>
-```
+    If it gives you a notification of "We are having trouble reconnecting you to Epic Games. Please check your internet connection." ignore it.
 
-You can add the .exe directory by dragging and dropping the file onto the terminal.
+=== ":Icons-epicpreview: Preview"
 
-Go through and log in like usual.
+    !!! Bug "The new (preview) version of the Epic Games launcher does not work with Wine currently"
 
-Once you're logged in, I recommend that you disable:
-
-- Minimize to System Tray
-- Run When My Computer Starts
-- Game Library
-- Notifications
-
-??? Abstract "Image"
-    ![](img/EpicSettings.png)
-
-If it gives you a notification of "We are having trouble reconnecting you to Epic Games. Please check your internet connection." ignore it.
+    Since Epic Games made it really difficult to get the Windows installer on Linux, [Click Here](https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherSetup-x86_64.exe) to download it instead.
 
 ## :simple-unrealengine: Installing Unreal Engine
 
-On the top left of the Epic Games Launcher, there will be 2 options. We want to select Unreal Engine.
+===  ":simple-epicgames: Stable"
 
-![epicgames1](img/epicgames1.png)
+    On the top left of the Epic Games Launcher, there will be 2 options. We want to select Unreal Engine.
 
-Then at the top, there will be different tabs. Go ahead and click the “Library” option.
+    ![epicgames1](img/epicgames1.png)
 
-![epicgames2](img/epicgames2.png)
+    Then at the top, there will be different tabs. Go ahead and click the “Library” option.
 
-Near where you just clicked, there should be the option to install a new version of UE, click the plus sign and a new UE instance should appear grayed out.
+    ![epicgames2](img/epicgames2.png)
 
-![epicgames3](img/epicgames3.png)
-![epicgames4](img/epicgames4.png)
+    Near where you just clicked, there should be the option to install a new version of UE, click the plus sign and a new UE instance should appear grayed out.
 
-We do not want the latest version of UE, as Payday 3 uses version 5.5.4 as of Update 3.8
+    ![epicgames3](img/epicgames3.png)
+    ![epicgames4](img/epicgames4.png)
 
-To change the version to install, click the version number and a small menu will appear with all the options. Just find 5.5.4 and click on it.
+    We do not want the latest version of UE, as Payday 3 uses version 5.5.4 as of Update 3.8
 
-Then click install. A menu might pop up and say where you want to install this, just let it use the default location and click Install.
+    To change the version to install, click the version number and a small menu will appear with all the options. Just find 5.5.4 and click on it.
 
-This will take a while, regardless of your internet speed. You can check your install speed with the “Downloads” option in the lower left corner.
+    Then click install. A menu might pop up and say where you want to install this, just let it use the default location and click Install.
 
-![epicgames5](img/epicgames5.png)
+    This will take a while, regardless of your internet speed. You can check your install speed with the “Downloads” option in the lower left corner.
+
+    ![epicgames5](img/epicgames5.png)
+
+=== ":Icons-epicpreview: Preview"
+
+    !!! Bug "The new (preview) version of the Epic Games launcher does not work with Wine currently"
 
 ## :simple-unrealengine: Unreal Engine Project
 
@@ -134,101 +148,113 @@ You are going to make two shortcuts.
 
 ### :lucide-corner-down-right: Unreal Editor
 
-Start with:
+===  ":simple-epicgames: Stable"
 
-``` { .sh .copy }
-nano $HOME/bin/UnrealEditor.sh
-```
+    Start with:
 
-Then paste this in:
+    ``` { .sh .copy }
+    nano $HOME/bin/UnrealEditor.sh
+    ```
 
-``` { .sh .copy }
-#!/usr/bin/env bash
-export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
-exec wine "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe"
-```
+    Then paste this in:
 
-Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
+    ``` { .sh .copy }
+    #!/usr/bin/env bash
+    export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
+    exec wine "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe"
+    ```
 
-Then do:
+    Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
-``` { .sh .copy }
-chmod +x $HOME/bin/UnrealEditor.sh
-```
+    Then do:
 
-To make a desktop file:
+    ``` { .sh .copy }
+    chmod +x $HOME/bin/UnrealEditor.sh
+    ```
 
-``` { .sh .copy }
-nano "$HOME/Desktop/Unreal Editor.desktop"
-```
+    To make a desktop file:
 
-And paste in:
+    ``` { .sh .copy }
+    nano "$HOME/Desktop/Unreal Editor.desktop"
+    ```
 
-``` { .sh .copy }
-[Desktop Entry]
-Name=Unreal Editor
-Type=Application
-Exec=$HOME/bin/UnrealEditor.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UE.png
-StartupNotify=true
-Terminal=false
-```
-Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
+    And paste in:
 
-Then do:
+    ``` { .sh .copy }
+    [Desktop Entry]
+    Name=Unreal Editor
+    Type=Application
+    Exec=$HOME/bin/UnrealEditor.sh
+    Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UE.png
+    StartupNotify=true
+    Terminal=false
+    ```
+    Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
-``` { .sh .copy }
-chmod +x "$HOME/Desktop/Unreal Editor.desktop"
-```
+    Then do:
+
+    ``` { .sh .copy }
+    chmod +x "$HOME/Desktop/Unreal Editor.desktop"
+    ```
+
+=== ":Icons-epicpreview: Preview"
+
+    !!! Bug "The new (preview) version of the Epic Games launcher does not work with Wine currently"
 
 ### :lucide-corner-down-right: Unreal Engine Project
 
-Start with: 
+===  ":simple-epicgames: Stable"
 
-``` { .sh .copy }
-nano $HOME/bin/UnrealProject.sh
-```
+    Start with: 
 
-Then paste this in:
+    ``` { .sh .copy }
+    nano $HOME/bin/UnrealProject.sh
+    ```
 
-``` { .sh .copy }
-#!/usr/bin/env bash
-export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
-exec wine "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe" "$HOME/Documents/Unreal Projects/PAYDAY3/PAYDAY3.uproject"
-```
+    Then paste this in:
 
-Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
+    ``` { .sh .copy }
+    #!/usr/bin/env bash
+    export WINEPREFIX="$HOME/WinePrefixes/PD3Modding"
+    exec wine "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe" "$HOME/Documents/Unreal Projects/PAYDAY3/PAYDAY3.uproject"
+    ```
 
-Then do:
+    Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
-``` { .sh .copy }
-chmod +x $HOME/bin/UnrealProject.sh
-```
+    Then do:
 
-To make a desktop file:
+    ``` { .sh .copy }
+    chmod +x $HOME/bin/UnrealProject.sh
+    ```
 
-``` { .sh .copy }
-nano "$HOME/Desktop/Unreal PAYDAY3 Project.desktop"
-```
+    To make a desktop file:
 
-And paste in:
+    ``` { .sh .copy }
+    nano "$HOME/Desktop/Unreal PAYDAY3 Project.desktop"
+    ```
 
-``` { .sh .copy }
-[Desktop Entry]
-Name=Unreal PAYDAY3 Project
-Type=Application
-Exec=$HOME/bin/UnrealProject.sh
-Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UEPJ.png
-StartupNotify=true
-Terminal=false
-```
-Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
+    And paste in:
 
-Then do:
+    ``` { .sh .copy }
+    [Desktop Entry]
+    Name=Unreal PAYDAY3 Project
+    Type=Application
+    Exec=$HOME/bin/UnrealProject.sh
+    Icon=$HOME/WinePrefixes/PD3Modding/drive_c/Icons/UEPJ.png
+    StartupNotify=true
+    Terminal=false
+    ```
+    Press ++ctrl+x++ to start exit, ++y++ to save, then ++enter++ to finalize.
 
-``` { .sh .copy }
-chmod +x "$HOME/Desktop/Unreal PAYDAY3 Project.desktop"
-```
+    Then do:
+
+    ``` { .sh .copy }
+    chmod +x "$HOME/Desktop/Unreal PAYDAY3 Project.desktop"
+    ```
+
+=== ":Icons-epicpreview: Preview"
+
+    !!! Bug "The new (preview) version of the Epic Games launcher does not work with Wine currently"
 
 ## Wwise Integration
 

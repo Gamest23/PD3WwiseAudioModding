@@ -4,14 +4,13 @@ icon: simple/linux
 
 # :Fmodel-fmodel: FModel
 
-!!! Note
-    This guide is under the impression you went through the [:simple-linux: first time setup](../../First Time Setup/First Time Setup Linux/Linux.md)
+!!! Note "This guide is under the impression you went through the [:simple-linux: first time setup](../../First Time Setup/First Time Setup Linux/Linux.md)"
 
 !!! Warning
     FModel does not operate 100% with Wine. 
     
     - Sometimes, FModel will refuse to open, regardless of what you change.
-    - Some Wwise Events do not replay properly. Only way you can listen to them being to export the audio, and listen with your software media player.
+    - Some Wwise Events do not replay properly. Only way you can listen to them being to export the audio, and listen with your installed media player.
     - And potentially more undocumented issues.
 
 ## DotnetDesktop10
@@ -37,10 +36,10 @@ Open a new terminal, and enter the WinePrefix.
     export WINEPREFIX=~/WinePrefixes/PD3Modding
     ```
 
-Then enter: 
+Then enter (replacing `<.exe FILE>` with the downloaded file): 
 
 ``` { .sh .copy }
-wine <YOUR INSTALLER .exe>
+wine <.exe FILE>
 ```
 
 You can add the .exe directory by dragging and dropping the file onto the terminal.
@@ -49,15 +48,17 @@ Go through the installer as usual. Once it's installed, you can close/exit the t
 
 ## Download
 
-Download Fmodel here: [fmodel.app](https://fmodel.app/)
+Download Fmodel :Fmodel-fmodel: here: [fmodel.app](https://fmodel.app/)
 
 Open a new terminal.
 
-Extract the .zip with:
+Extract the .zip with (replacing `<.zip FILE>` with the downloaded file):
 
 ``` { .sh .copy }
-7z x <YOUR .zip HERE> -o$HOME/WinePrefixes/PD3Modding/drive_c/Fmodel
+7z x <.zip FILE> -o$HOME/WinePrefixes/PD3Modding/drive_c/Fmodel
 ```
+
+You can add the .zip directory by dragging and dropping the file onto the terminal.
 
 ## :fontawesome-solid-display: Creating a desktop shortcut
 
@@ -114,12 +115,11 @@ Then do:
 chmod +x "$HOME/Desktop/FModel.desktop"
 ```
 
-
 ## Setup
 
-Open FModel
+Open FModel :Fmodel-fmodel:
 
-??? "If FModel does not open"
+??? "If FModel :Fmodel-fmodel: does not open"
     Change Fmodel.sh
 
     ``` { .sh .copy }
@@ -151,6 +151,35 @@ The "UE Versions: should be `GAME_UE5_5`
 
 ![](img/DetectedGame.png)
 
+??? Bug "If the dropdown menus are black/blank"
+
+    In your WinePrefix,
+
+    ??? "If you don't remember how to enter the WinePrefix"
+        ``` { .sh .copy }
+        echo $SHELL
+        ```
+
+        If the output is /bin/fish:
+
+        ``` { .sh .copy }
+        set -x WINEPREFIX ~/WinePrefixes/PD3Modding
+        ```
+
+        If the output is /bin/bash:
+
+        ``` { .sh .copy }
+        export WINEPREFIX=~/WinePrefixes/PD3Modding
+        ```
+
+    Enter:
+
+    ``` { .sh .copy }
+    wine reg add 'HKCU\Software\Microsoft\Avalon.Graphics' /v DisableHWAcceleration /t REG_DWORD /d 1 /f
+    ```
+
+    And restart FModel :Fmodel-fmodel:
+
 And click OK
 
 ## AES
@@ -169,7 +198,7 @@ And click OK.
 
 ## Mapping File
 
-You can generate a .usmap with FModel locally.
+You can generate a .usmap with FModel :Fmodel-fmodel: locally.
 
 Click Settings at the top
 

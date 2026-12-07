@@ -7,7 +7,7 @@ icon: simple/linux
 !!! Warning
     I do not recommend you use an "Immutable Linux Distro", such as Bazzite :Icons-bazzite: or SteamOS :simple-steam:. The guide does not support those types of Linux Distros.
 
-    This guide does not support ARM/arm64 processors.
+    This guide does not support ARM64/AArch64 processors.
 
 ## Blank Project or PDML?
 
@@ -46,7 +46,7 @@ This process also **requires** sudo access on your linux device.
 
 ## Tools to install
 
-[Linux-File-Converter-Addon :simple-github:](https://github.com/Lich-Corals/linux-file-converter-addon) to convert media files locally instead of relying on a website.
+[Konvert :simple-github:](https://github.com/enesehs/konvert) to convert media files locally instead of relying on a website.
 
 ----
 

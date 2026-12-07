@@ -4,11 +4,11 @@ icon: simple/wine
 
 # :simple-wine: Wine
 
-## Installing Wine
+## Installing Wine & WineTricks
 
-Version 11.23 (development branch) is what the guide uses.
+Wine Version 11.23 (development branch) is what the guide uses.
 
-!!! Warning "Using Wine on the Development branch means Wine is constantly being updated. As a result this guide becomes irrelevant until I fix"
+!!! Warning "Using Wine on the Development branch means Wine is constantly being updated. This means that this guide can become irrelevant in the matter of an update."
 
 Installing Wine will vary depending on the Linux used:
 
@@ -42,11 +42,10 @@ Installing Wine will vary depending on the Linux used:
 
     ----
 
-
 ## WinePrefix
 
 ??? Question "Why are we making a WinePrefix?"
-    This is so we can have a controlled environment, and to ensure the following steps work without issue.
+    This is so we can have a controlled environment, and to ensure the following steps work without issue. You can just use the default "~/.wine" directory for your WinePrefix if you wish, you just need to keep it in mind when Creating Desktop Shortcuts comes up.
 
 In your Distro's terminal, enter the following:
 
@@ -85,13 +84,13 @@ wineboot -u
 In the **same** terminal that set the WinePrefix, enter the following in **this specific order**:
 
 ``` { .sh .copy }
-winetricks dotnet35 dotnet35sp1 dotnet40 dotnet48 vcrun2022 corefonts dxvk && winecfg -v win10
+winetricks corefonts dxvk d3dcompiler_47 vkd3d dotnet35 dotnet35sp1 dotnet40 dotnet48 && winecfg -v win10
 ```
 
-Some of the installers may fail, this is fine.
+Some of the installers may fail, this is fine. Just run the command again, and it'll most likely succeed. If it doesn't, remove the dependency that is failing from the command.
 
 ??? Question "Why are we installing older versions of dotnet first?"
-    Installing in this specific order will ensure that proper registry values are created, Wwise and Visual Studio 2022 :material-microsoft-visual-studio: uses these values to check if dotnet48 is installed.
+    Installing in this specific order will ensure that proper registry values are created, Wwise and Visual Studio 2022 :material-microsoft-visual-studio: uses these values to check if dotnet48 is installed. Whether this information is correct or not, this has been the most reliable way of ensuring applications see dotnet48.
 
 You can close/exit this terminal now.
 
@@ -193,4 +192,4 @@ mkdir -d $HOME/WindPrefixes/PD3Modding/drive_c/UE5Output
 
 ----
 
-[:material-microsoft-visual-studio: Visual Studio](Visual Studio.md)
+[:simple-wwise: Wwise](Wwise.md)

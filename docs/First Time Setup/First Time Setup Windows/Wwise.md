@@ -40,8 +40,16 @@ Then click Next. Ignore the next screen and click Install. And accept.
 
 This also might take a while, depending on your internet speed.
 
-At this point, we have done a lot, to make sure everything will work smoothly, go ahead and restart your computer and continue.
+## Wwise Project
+
+Luckily for you, there is a pre-made Wwise Project that you can just download and start using immediately.
+
+[PD3WwiseProject](https://github.com/Gamest23/PD3WwiseProject/archive/refs/heads/main.zip) [:simple-github:](https://github.com/Gamest23/PD3WwiseProject)
+
+Download the .zip file, and extract it somewhere like your desktop (just the PD3WwiseProject-main folder)
+
+You can open the project by opening the `Guide Project.wproj` file
 
 ----
 
-[:fontawesome-solid-computer: Post Restart](../First%20Time%20Setup%20Windows/Post%20Restart.md)
+[:material-microsoft-visual-studio: Visual Studio 2022](./Visual Studio.md)
