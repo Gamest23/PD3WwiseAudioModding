@@ -167,7 +167,7 @@ git -C $HOME/WinePrefixes/PD3Modding/drive_c clone https://github.com/Gamest23/P
 In your Distro's terminal, enter:
 
 ``` { .sh .copy }
-mdkir -p $HOME/bin
+mkdir -p $HOME/bin
 ```
 
 You are going to make two shortcuts.

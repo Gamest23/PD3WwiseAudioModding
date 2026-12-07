@@ -141,7 +141,7 @@ Close Unreal Engine, and Epic Games.
 In your Distro's terminal, enter (if you haven't already):
 
 ``` { .sh .copy }
-mdkir -p $HOME/bin
+mkdir -p $HOME/bin
 ```
 
 You are going to make two shortcuts.

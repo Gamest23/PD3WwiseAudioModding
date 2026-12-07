@@ -65,7 +65,7 @@ You can add the .zip directory by dragging and dropping the file onto the termin
 Open a new terminal, and enter (if you haven't before):
 
 ``` { .sh .copy }
-mdkir -p $HOME/bin
+mkdir -p $HOME/bin
 ```
 
 Start with: 
