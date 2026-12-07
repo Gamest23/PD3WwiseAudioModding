@@ -16,11 +16,9 @@ nav = [
     {"First Time Setup" = "First Time Setup/First Time Setup.md"},
     {"Windows" = [
       {"Windows" = "First Time Setup/First Time Setup Windows/Windows.md"},
+      {"Wwise" = "First Time Setup/First Time Setup Windows/Wwise.md"},
       {"Visual Studio" = "First Time Setup/First Time Setup Windows/Visual Studio.md"},
       {"Unreal Engine" = "First Time Setup/First Time Setup Windows/Unreal Engine.md"},
-      {"Wwise" = "First Time Setup/First Time Setup Windows/Wwise.md"},
-      {"Post Restart" = "First Time Setup/First Time Setup Windows/Post Restart.md"},
-      {"Unreal Project" = "First Time Setup/First Time Setup Windows/UE Project.md"},
     ]},
     {"Linux" = [
       {"Linux" = "First Time Setup/First Time Setup Linux/Linux.md"},
@@ -31,6 +29,7 @@ nav = [
     ]}
   ]},
   {"FModel" = [
+    { "Fmodel" = "Fmodel/Fmodel.md"},
     { "Windows" = "Fmodel/Windows/WindowsFmodel.md"},
     { "Linux" = "Fmodel/Linux/LinuxFmodel.md"},
   ]},
