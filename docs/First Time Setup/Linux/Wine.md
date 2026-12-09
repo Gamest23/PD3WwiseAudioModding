@@ -42,6 +42,13 @@ Installing Wine will vary depending on the Linux used:
 
     ----
 
+??? Tip
+    If you're using a script, like [Remember Window Positions :simple-github:](https://github.com/rxappdev/RememberWindowPositions) for KDE Plasma, in your Blacklist add: 
+    
+    ```
+    *.exe
+    ```
+    
 ## WinePrefix
 
 ??? Question "Why are we making a WinePrefix?"
@@ -73,11 +80,18 @@ Output matches which tab to use:
 
 !!! Info "When setting the WinePrefix, it is tied to that specific terminal instance. Not any other/new one."
 
-Set up the configuration of the WinePrefix. Install Wine Mono if it asks.
+Enter the config (Install Wine Mono if prompted):
 
 ``` { .sh .copy }
-wineboot -u
+winecfg
 ```
+
+In the `Drives` tab, you need to make a new drive letter, `Y:`. That drive needs to point to your current user's home folder.
+
+??? Example
+    ![](img/WineYDrive.png)
+
+Ensure you click Apply, then exit the config window.
 
 ## Winetricks
 
